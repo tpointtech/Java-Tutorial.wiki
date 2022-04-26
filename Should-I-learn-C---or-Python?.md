@@ -40,7 +40,7 @@ The above program is used to display the use of [basic Python commands](https://
 
 Web development has many uses for Python in the actual world. This gives safety and handiness to the application software. Python has an amount of web application frameworks like Django and Flask, which allow fast application growth. Data Science is an extremely-needed skill, and Data science is nowadays attaining the uppermost attention. It is turning into some of the most vital extents with applications of Python programming. Python libraries such as Pandas, NumPy, SciPy, numerous, etc., support you to work on statistical analysis and extract worthless facts and knowledge. In the area of Machine Learning, algorithms are one of the most serious actual existence makes use of Python. Developers can write algorithms effortlessly with the usage of the programming language. Gaming app build-up is now a distinguished business, and it has many programs in [Python programming](https://www.tutorialandexample.com/python-tutorial). Many libraries can be extensively used for exciting game build-up.
 
-**Differences between C++ and Python in various terms: **
+**Differences between C++ and Python in various terms:**
 
 There are many [differences between C++ and Python](https://www.javatpoint.com/cpp-vs-python), here we will discuss few of them:
 1. Definition: C++ is a high-level and object-oriented programming language. It benefits the user to go for practical programming near the CPU and allows full control of the machine. In contrast, Python is an interpreted, high-level, and universal-purpose programming language used to build up all varieties of tasks.

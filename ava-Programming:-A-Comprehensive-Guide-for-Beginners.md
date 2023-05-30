@@ -5,7 +5,7 @@ This article serves as a comprehensive guide for beginners who are interested in
 **Getting Started with Java:**
 * Installing the Java Development Kit (JDK)
 * Setting up the Java Development Environment
-* Writing your first Java program
+* [Writing your first Java program](https://www.javatpoint.com/simple-program-of-java)
 * Compiling and executing Java programs
 
 **Java Syntax and Fundamental Concepts:**
@@ -13,7 +13,7 @@ This article serves as a comprehensive guide for beginners who are interested in
 * Variables, data types, and operators in Java
 * Control flow statements such as if-else, switch, and loops
 * Working with arrays and ArrayLists
-* Exception handling in Java
+* [Exception handling in Java](https://www.javatpoint.com/exception-handling-in-java)
 
 **Object-Oriented Programming (OOP) in Java:**
 * Grasping the [core principles of OOPs](https://www.javatpoint.com/java-oops-concepts)
@@ -48,13 +48,13 @@ This article serves as a comprehensive guide for beginners who are interested in
 * Understanding lambda expressions and functional programming
 * Utilizing reflection and runtime type information
 * Working with Java Annotations
-* Mastering Java I/O and Serialization
+* [Mastering Java I/O and Serialization](https://www.javatpoint.com/java-io)
 
 **Java Tools and Frameworks:**
 * Choosing an Integrated Development Environment (IDE) for Java programming
 * Utilizing build tools such as Apache Maven and Gradle
-* Introduction to unit testing frameworks like JUnit
-* Exploring popular Java frameworks and libraries such as Spring and Hibernate
+* [Introduction to unit testing frameworks like JUnit](https://www.javatpoint.com/junit-tutorial)
+* Exploring popular Java frameworks and libraries such as [Spring](https://www.javatpoint.com/spring-tutorial) and [Hibernate](https://www.javatpoint.com/hibernate-tutorial)
 * Deploying applications on application servers like Apache Tomcat and WildFly
 
 **Conclusion:**

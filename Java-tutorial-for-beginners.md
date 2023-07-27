@@ -1,30 +1,30 @@
 Welcome to the Java tutorial for beginners! In this tutorial, we will introduce you to the basics of Java programming, step by step. By the end, you'll have a solid foundation to start building your Java applications. Let's get started!
 
 ### Table of Contents:
-Introduction to Java
-Setting up the Development Environment
-Your First Java Program
-Variables and Data Types
-Operators
-Control Flow
-Arrays
-Methods and Functions
-Object-Oriented Programming (OOP) Basics
-Classes and Objects
-Constructors and Encapsulation
-Inheritance
-Polymorphism
-Exception Handling
-File Handling
-Introduction to Java Collections
-ArrayList and LinkedList
-HashSet and HashMap
-Java Streams
-Multithreading Basics
-Synchronization and Thread Safety
-Introduction to Java GUI (Graphical User Interface)
-Event Handling
-Deploying Java Applications
+* Introduction to Java
+* Setting up the Development Environment
+* Your First Java Program
+* Variables and Data Types
+* Operators
+* Control Flow
+* Arrays
+* Methods and Functions
+* Object-Oriented Programming (OOP) Basics
+* Classes and Objects
+* Constructors and Encapsulation
+* Inheritance
+* Polymorphism
+* Exception Handling
+* File Handling
+* Introduction to Java Collections
+* ArrayList and LinkedList
+* HashSet and HashMap
+* Java Streams
+* Multithreading Basics
+* Synchronization and Thread Safety
+* Introduction to Java GUI (Graphical User Interface)
+* Event Handling
+* Deploying Java Applications
 
 ### Introduction to Java:
 Java is a high-level, object-oriented programming language developed by Sun Microsystems (now owned by Oracle). It is known for its platform independence, which means Java programs can run on various operating systems without modification. Java is widely used in web development, mobile app development, enterprise systems, and more.

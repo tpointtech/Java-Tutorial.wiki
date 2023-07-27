@@ -3,7 +3,7 @@ Welcome to the Java tutorial for beginners! In this tutorial, we will introduce 
 ### Table of Contents:
 * [Introduction to Java](https://github.com/javatpoint/Java-Tutorial/wiki/Java-tutorial-for-beginners#introduction-to-java)
 * [Setting up the Development Environment](https://github.com/javatpoint/Java-Tutorial/wiki/Java-tutorial-for-beginners#setting-up-the-development-environment)
-* 
+* Your First Java Program:
 * Variables and Data Types
 * Operators
 * Control Flow

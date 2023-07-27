@@ -1,7 +1,7 @@
 Welcome to the Java tutorial for beginners! In this tutorial, we will introduce you to the basics of Java programming, step by step. By the end, you'll have a solid foundation to start building your Java applications. Let's get started!
 
 ### Table of Contents:
-* Introduction to Java
+* [Introduction to Java](https://github.com/javatpoint/Java-Tutorial/wiki/Java-tutorial-for-beginners#introduction-to-java)
 * Setting up the Development Environment
 * Your First Java Program
 * Variables and Data Types

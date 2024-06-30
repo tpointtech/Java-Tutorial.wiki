@@ -1,6 +1,7 @@
 ### Understanding the Java `toString()` Method: Advantages and Disadvantages
 
-In Java, the `toString()` method is a fundamental part of the `Object` class and is used to provide a string representation of an object. This method is incredibly useful for debugging and logging purposes, but it also has its pros and cons. In this blog post, we will explore the `toString()` method, its advantages, and disadvantages, and provide some best practices for using it effectively.
+In Java, the `toString()` method is a fundamental part of the `Object` class and is used to provide a string representation of an object. This method is incredibly useful for debugging and logging purposes, but it also has its pros and cons.
+In this blog post, we will explore the [Java `toString()` method](https://www.javatpoint.com/understanding-toString()-method), its advantages, and disadvantages, and provide some best practices for using it effectively.
 
 #### What is the `toString()` Method?
 
@@ -83,4 +84,5 @@ In this example, the `toString()` method has been overridden to return a string 
 
 #### Conclusion
 
-The `toString()` method in Java is a powerful tool that can greatly enhance debugging, logging, and user interaction by providing a clear and meaningful representation of an object's state. While it comes with some disadvantages, such as maintenance overhead and potential performance issues, following best practices can help mitigate these concerns. By carefully designing and updating the `toString()` method, you can leverage its advantages to create more maintainable and user-friendly Java applications.
+The `toString()` method in Java is a powerful tool that can greatly enhance debugging, logging, and user interaction by providing a clear and meaningful representation of an object's state. While it comes with some disadvantages, such as maintenance overhead and potential performance issues, following best practices can help mitigate these concerns. 
+By carefully designing and updating the `toString()` method, you can leverage its advantages to create more maintainable and user-friendly Java applications.

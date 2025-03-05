@@ -1,6 +1,6 @@
 ## Exploring Java String compareTo(): A Practical Guide
 
-In Java programming, working with strings is a common task, and understanding how to compare strings is essential for many applications. One of the methods used for [string comparison in Java is the compareTo() method](https://www.javatpoint.com/java-string-compareto). In this blog post, we'll delve into the compareTo() method, its functionality, and provide examples to illustrate its usage.
+In Java programming, working with strings is a common task, and understanding how to compare strings is essential for many applications. One of the methods used for [string comparison in Java is the compareTo() method](https://www.tpointtech.com/java-string-compareto). In this blog post, we'll delve into the compareTo() method, its functionality, and provide examples to illustrate its usage.
 
 ### Understanding the compareTo() Method
 
@@ -51,4 +51,4 @@ The comparison is based on the Unicode values of the characters in the strings.
 
 **Conclusion**
 
-The compareTo() method is a valuable tool for comparing strings in Java, providing a straightforward way to determine their relative ordering. By understanding its functionality and syntax, you can efficiently perform string comparisons and implement logic based on the comparison results in your [Java programs](https://www.javatpoint.com/java-programs). Experiment with different strings, explore edge cases, and elevate your Java programming skills with the versatile compareTo() method!
+The compareTo() method is a valuable tool for comparing strings in Java, providing a straightforward way to determine their relative ordering. By understanding its functionality and syntax, you can efficiently perform string comparisons and implement logic based on the comparison results in your [Java programs](https://www.tpointtech.com/java-programs). Experiment with different strings, explore edge cases, and elevate your Java programming skills with the versatile compareTo() method!

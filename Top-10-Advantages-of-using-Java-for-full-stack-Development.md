@@ -21,7 +21,7 @@ Java is a widely adopted and versatile programming language that offers numerous
 
 **Long-Term Compatibility:** Java maintains backward compatibility, ensuring that applications developed on older versions will continue to work on newer versions of the language. This provides stability and reduces the need for frequent updates and rewrites.
 
-Overall, the combination of platform independence, a robust standard library, OOP support, and a thriving ecosystem of frameworks makes Java an excellent choice for [full stack Java development](https://training.tpointtech.com/fullstack-java-training). It has stood the test of time as a reliable and powerful language, making it a top choice for building modern web applications and enterprise solutions.
+Overall, the combination of platform independence, a robust standard library, OOP support, and a thriving ecosystem of frameworks makes Java an excellent choice for [full stack Java development](https://training.javatpoint.com/fullstack-java-training). It has stood the test of time as a reliable and powerful language, making it a top choice for building modern web applications and enterprise solutions.
 
 
 

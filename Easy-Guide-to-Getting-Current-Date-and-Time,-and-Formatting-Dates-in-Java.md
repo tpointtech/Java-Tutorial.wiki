@@ -1,6 +1,6 @@
 ## Getting started with Current Date and Time, and Formatting Dates in Java
 
-In Java programming, it's pretty common to work with dates and times. You might want to know what the [current date and time](https://www.javatpoint.com/java-get-current-date) are, or you might need to make them look nice and tidy. Let's see how to do that with some simple examples.
+In Java programming, it's pretty common to work with dates and times. You might want to know what the [current date and time](https://www.tpointtech.com/java-get-current-date) are, or you might need to make them look nice and tidy. Let's see how to do that with some simple examples.
 
 ![Current Date and Time in Java Example](https://scanftree.com/images/java/date-and-time-java.png)
 

@@ -1,7 +1,7 @@
 ### Understanding the Java `toString()` Method: Advantages and Disadvantages
 
 In Java, the `toString()` method is a fundamental part of the `Object` class and is used to provide a string representation of an object. This method is incredibly useful for debugging and logging purposes, but it also has its pros and cons.
-In this blog post, we will explore the [Java `toString()` method](https://www.javatpoint.com/understanding-toString()-method), its advantages, and disadvantages, and provide some best practices for using it effectively.
+In this blog post, we will explore the [Java `toString()` method](https://www.tpointtech.com/understanding-toString()-method), its advantages, and disadvantages, and provide some best practices for using it effectively.
 
 #### What is the `toString()` Method?
 

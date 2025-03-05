@@ -44,4 +44,4 @@ In this example, we utilize a string named original String containing the text "
 * Usage of negative indices or an endIndex greater than the string's length will lead to an IndexOutOfBoundsException.
 * The original string remains unaltered after extracting substrings.
 
-In conclusion, mastering the [substring() method in Java](https://www.javatpoint.com/substring) empowers developers to efficiently manipulate and process text data within their applications. This understanding is fundamental for various string manipulation and text processing tasks, enhancing the versatility and efficiency of Java programs.
+In conclusion, mastering the [substring() method in Java](https://www.tpointtech.com/substring) empowers developers to efficiently manipulate and process text data within their applications. This understanding is fundamental for various string manipulation and text processing tasks, enhancing the versatility and efficiency of Java programs.

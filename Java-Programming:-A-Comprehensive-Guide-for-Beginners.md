@@ -1,11 +1,11 @@
 ## Introduction to Java Programming:
-Java is a versatile and robust programming language that has gained widespread popularity due to its portability and flexibility. Developed by Sun Microsystems (now owned by Oracle Corporation) in the mid-1990s, [Java has become one of the most widely used programming languages in the world](https://www.javatpoint.com/java-tutorial). 
+Java is a versatile and robust programming language that has gained widespread popularity due to its portability and flexibility. Developed by Sun Microsystems (now owned by Oracle Corporation) in the mid-1990s, [Java has become one of the most widely used programming languages in the world](https://www.tpointtech.com/java-tutorial). 
 This article serves as a comprehensive guide for beginners who are interested in diving into the world of Java programming.
 
 **Getting Started with Java:**
 * Installing the Java Development Kit (JDK)
 * Setting up the Java Development Environment
-* [Writing your first Java program](https://www.javatpoint.com/simple-program-of-java)
+* [Writing your first Java program](https://www.tpointtech.com/simple-program-of-java)
 * Compiling and executing Java programs
 
 **Java Syntax and Fundamental Concepts:**
@@ -13,10 +13,10 @@ This article serves as a comprehensive guide for beginners who are interested in
 * Variables, data types, and operators in Java
 * Control flow statements such as if-else, switch, and loops
 * Working with arrays and ArrayLists
-* [Exception handling in Java](https://www.javatpoint.com/exception-handling-in-java)
+* [Exception handling in Java](https://www.tpointtech.com/exception-handling-in-java)
 
 **Object-Oriented Programming (OOP) in Java:**
-* Grasping the [core principles of OOPs](https://www.javatpoint.com/java-oops-concepts)
+* Grasping the [core principles of OOPs](https://www.tpointtech.com/java-oops-concepts)
 * Creating and utilizing classes, objects, and methods
 * Encapsulation, inheritance, and polymorphism in Java
 * Implementing abstraction and interfaces
@@ -39,7 +39,7 @@ This article serves as a comprehensive guide for beginners who are interested in
 **Java Database Connectivity (JDBC):**
 * Interacting with relational databases using Java
 * Understanding JDBC and database drivers
-* [Establishing database connections in Java](https://www.javatpoint.com/steps-to-connect-to-the-database-in-java)
+* [Establishing database connections in Java](https://www.tpointtech.com/steps-to-connect-to-the-database-in-java)
 * Executing queries and modifying data
 * Best practices for Java database programming
 
@@ -48,13 +48,13 @@ This article serves as a comprehensive guide for beginners who are interested in
 * Understanding lambda expressions and functional programming
 * Utilizing reflection and runtime type information
 * Working with Java Annotations
-* [Mastering Java I/O and Serialization](https://www.javatpoint.com/java-io)
+* [Mastering Java I/O and Serialization](https://www.tpointtech.com/java-io)
 
 **Java Tools and Frameworks:**
 * Choosing an Integrated Development Environment (IDE) for Java programming
 * Utilizing build tools such as Apache Maven and Gradle
-* [Introduction to unit testing frameworks like JUnit](https://www.javatpoint.com/junit-tutorial)
-* Exploring popular Java frameworks and libraries such as [Spring](https://www.javatpoint.com/spring-tutorial) and [Hibernate](https://www.javatpoint.com/hibernate-tutorial)
+* [Introduction to unit testing frameworks like JUnit](https://www.tpointtech.com/junit-tutorial)
+* Exploring popular Java frameworks and libraries such as [Spring](https://www.tpointtech.com/spring-tutorial) and [Hibernate](https://www.tpointtech.com/hibernate-tutorial)
 * Deploying applications on application servers like Apache Tomcat and WildFly
 
 **Conclusion:**

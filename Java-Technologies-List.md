@@ -1,6 +1,6 @@
 We don't have to install any additional software on the computers of our clients or other computers to create a web app. They can use their browsers as client clients to run the application. Businesses can update and maintain their web applications without having to deal with the hassle of maintaining and updating the application. These web applications can be used for online retail, webmail and online banking. A web application can be accessed by millions of people simultaneously, which makes it more popular. Businesses prefer Java development tools because of this.
 
-Let's now look at the [Java technologies List](https://www.javatpoint.com/java-technologies-list) we can use for creating web applications. To use Java, you must ensure that these technologies have been installed on your system. The server must also have a container or web server built in that can detect and execute the classes you create.
+Let's now look at the [Java technologies List](https://www.tpointtech.com/java-technologies-list) we can use for creating web applications. To use Java, you must ensure that these technologies have been installed on your system. The server must also have a container or web server built in that can detect and execute the classes you create.
 
 **1. Java Servlet API**
 Java Servlet, Java's first ever server-side web technology, allows you to create HTTP-specific classes. The servlet class increases the power and capabilities of the servers and hosts an application. These applications can be accessed via the request-response editor model.
@@ -16,7 +16,7 @@ The packages used for JSP page building are javax.servlet.jsp, javax.el, javax.s
 
 A single caption can be used to create a JSP technology page. These captions are then placed into the header.html file which describes site navigation. You can make changes to buttons and links by editing one file. The site will automatically redirect to that file.
 
-The [Java program](https://www.javatpoint.com/java-programs) development company asserts that JSP is the best technology to create powerful web contents like forms, surveys and more.
+The [Java program](https://www.tpointtech.com/java-programs) development company asserts that JSP is the best technology to create powerful web contents like forms, surveys and more.
 
 JavaServer Pages Standard Tag Library, (JSTL), integrates core functionality that is common to many JSP-based apps. You don't need to use tags from different vendors. Instead, you can use one set of tags. This configuration makes it possible to run your applications on any JSP container with JSTL support. It also increases the likelihood that the tag implementation will improve.
 
